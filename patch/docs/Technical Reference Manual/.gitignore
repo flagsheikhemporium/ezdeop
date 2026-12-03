@@ -1,0 +1,12 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.toc
+main-blx.bib
+*.bcf
+main.run.xml
+main.pdf
